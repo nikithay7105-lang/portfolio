@@ -76,3 +76,95 @@ window.addEventListener('load', () => {
     });
 
 });
+
+// Handle Section Box Clicks
+function handleSectionClick(section, documents) {
+    const modal = document.getElementById('documentModal');
+    const modalContent = document.getElementById('modalContent');
+    
+    // Show a document selection page for all portfolio sections.
+    let content = `
+        <h2 class="text-3xl font-serif mb-6 text-white">${getSectionTitle(section)}</h2>
+        <p class="text-neutral-400 mb-8">Choose a document to open:</p>
+        <div class="space-y-4">
+    `;
+    
+    documents.forEach(doc => {
+        const fileName = doc.split('/').pop();
+        const fileIcon = getFileIcon(doc);
+        content += `
+            <div class="document-item" onclick="openDocument('${doc}')">
+                ${fileIcon}
+                <div>
+                    <p class="text-white font-light">${fileName}</p>
+                    <p class="text-xs text-neutral-500 mt-1">${getFileType(doc)}</p>
+                </div>
+            </div>
+        `;
+    });
+    
+    content += `</div>`;
+    modalContent.innerHTML = content;
+    modal.classList.remove('hidden');
+}
+
+function closeDocumentModal() {
+    const modal = document.getElementById('documentModal');
+    modal.classList.add('hidden');
+}
+
+function openDocument(filePath) {
+    window.open(filePath, '_blank');
+    closeDocumentModal();
+}
+
+function getSectionTitle(section) {
+    const titles = {
+        'scratch': 'Scratch',
+        'fusion360': 'Fusion 360',
+        'mitapp': 'MIT App Inventor',
+        'tinkercad': 'Tinkercad',
+        'comphard': 'Computational Hardware',
+        'django': 'Django App Development',
+        'iot': 'IOT Assignment',
+        'android': 'Android App Development',
+        'myproject': 'My Project'
+    };
+    return titles[section] || 'Documents';
+}
+
+function getFileIcon(filePath) {
+    let icon = '📄';
+    if (filePath.endsWith('.pdf')) {
+        icon = '📕';
+    } else if (filePath.endsWith('.docx')) {
+        icon = '📝';
+    } else if (filePath.endsWith('.zip')) {
+        icon = '📦';
+    } else if (filePath.endsWith('.jpg') || filePath.endsWith('.png')) {
+        icon = '🖼️';
+    }
+    return `<span class="text-3xl mr-4">${icon}</span>`;
+}
+
+function getFileType(filePath) {
+    if (filePath.endsWith('.pdf')) {
+        return 'PDF Document';
+    } else if (filePath.endsWith('.docx')) {
+        return 'Word Document';
+    } else if (filePath.endsWith('.zip')) {
+        return 'Compressed Archive';
+    } else if (filePath.endsWith('.jpg') || filePath.endsWith('.png')) {
+        return 'Image File';
+    }
+    return 'File';
+}
+
+// Close modal when clicking outside
+document.addEventListener('click', function(event) {
+    const modal = document.getElementById('documentModal');
+    if (event.target === modal) {
+        closeDocumentModal();
+    }
+});
+

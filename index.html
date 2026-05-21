@@ -119,93 +119,133 @@
 
             <!-- Works Section -->
             <section id="works" class="min-h-screen py-24 px-8">
-                <div class="max-w-6xl mx-auto">
+                <div class="max-w-7xl mx-auto">
                     <span class="text-sm font-sans uppercase tracking-widest text-neutral-500 block mb-16">Selected
                         Works</span>
 
-                    <div class="space-y-32">
-                        <!-- Project 1 -->
-                        <div class="group grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-                            <div class="aspect-video bg-neutral-800 overflow-hidden relative">
-                                <div
-                                    class="absolute inset-0 bg-neutral-700/50 group-hover:scale-105 transition-transform duration-700 z-10">
+                    <!-- 9 Section Grid -->
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        
+                        <!-- 1. Scratch -->
+                        <div class="section-box border border-neutral-700 bg-neutral-900/40 hover:bg-neutral-800/60 transition-all duration-300 cursor-pointer overflow-hidden group" data-section="scratch" onclick="handleSectionClick('scratch', ['assets/scratch.pdf'])">
+                            <div class="p-12 h-full flex flex-col items-center justify-center text-center">
+                                <h3 class="text-2xl font-serif mb-4 group-hover:scale-110 transition-transform duration-300">Scratch</h3>
+                                <p class="text-sm text-neutral-500 font-light">Logic-based design and interactive prototyping</p>
+                                <div class="mt-8 text-xs text-neutral-600 group-hover:text-neutral-400 transition-colors">
+                                    Click to view →
                                 </div>
-                                <!-- REPLACE THIS IMAGE: Put your image in 'assets' folder and name it 'project1.jpg' -->
-                                <img src="assets/project1.jpg" alt="Project 1"
-                                    class="object-cover w-full h-full opacity-60 group-hover:opacity-100 transition-opacity duration-500">
                             </div>
-                            <div class="space-y-6">
-                                <h3 class="text-4xl font-serif italic">Parametric Modeling & Design</h3>
-                                <p class="text-neutral-400 font-light">Leveraging Fusion 360 to create precise,
-                                    manufacturing-ready 3D components for textile machinery applications.</p>
-                                <a href="assets/Fusion 360.pdf" target="_blank"
-                                    class="inline-block text-sm uppercase tracking-widest border-b border-neutral-700 pb-1 hover:border-neutral-100 transition-colors">View
-                                    Design Document</a>
-                            </div>
+                            <div class="h-1 bg-gradient-to-r from-neutral-700 via-neutral-500 to-transparent group-hover:via-neutral-300 transition-all duration-300"></div>
                         </div>
 
-                        <!-- Project 2 -->
-                        <div class="group grid grid-cols-1 md:grid-cols-2 gap-12 items-center md:flex-row-reverse">
-                            <div class="order-1 md:order-2 aspect-video bg-neutral-800 overflow-hidden relative">
-                                <div
-                                    class="absolute inset-0 bg-neutral-700/50 group-hover:scale-105 transition-transform duration-700 z-10">
+                        <!-- 2. Fusion 360 -->
+                        <div class="section-box border border-neutral-700 bg-neutral-900/40 hover:bg-neutral-800/60 transition-all duration-300 cursor-pointer overflow-hidden group" data-section="fusion360" onclick="handleSectionClick('fusion360', ['assets/Fusion 360.pdf', 'assets/Fusion 360.docx'])">
+                            <div class="p-12 h-full flex flex-col items-center justify-center text-center">
+                                <h3 class="text-2xl font-serif mb-4 group-hover:scale-110 transition-transform duration-300">Fusion 360</h3>
+                                <p class="text-sm text-neutral-500 font-light">Parametric modeling and 3D design</p>
+                                <div class="mt-8 text-xs text-neutral-600 group-hover:text-neutral-400 transition-colors">
+                                    2 documents →
                                 </div>
-                                <!-- REPLACE THIS IMAGE: Put your image in 'assets' folder and name it 'project2.jpg' -->
-                                <img src="assets/project2.jpg" alt="Project 2"
-                                    class="object-cover w-full h-full opacity-60 group-hover:opacity-100 transition-opacity duration-500">
                             </div>
-                            <div class="order-2 md:order-1 space-y-6">
-                                <h3 class="text-4xl font-serif italic">Rapid Prototyping</h3>
-                                <p class="text-neutral-400 font-light">Utilizing TinkerCAD for conceptual development
-                                    and structural logic analysis of rapid prototypes.</p>
-                                <a href="assets/Tinker cad.pdf" target="_blank"
-                                    class="inline-block text-sm uppercase tracking-widest border-b border-neutral-700 pb-1 hover:border-neutral-100 transition-colors">View
-                                    Project Report</a>
-                            </div>
+                            <div class="h-1 bg-gradient-to-r from-neutral-700 via-neutral-500 to-transparent group-hover:via-neutral-300 transition-all duration-300"></div>
                         </div>
 
-                        <!-- Project 3 -->
-                        <div class="group grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-                            <div class="aspect-video bg-neutral-800 overflow-hidden relative">
-                                <div
-                                    class="absolute inset-0 bg-neutral-700/50 group-hover:scale-105 transition-transform duration-700 z-10">
+                        <!-- 3. MIT App Inventor -->
+                        <div class="section-box border border-neutral-700 bg-neutral-900/40 hover:bg-neutral-800/60 transition-all duration-300 cursor-pointer overflow-hidden group" data-section="mitapp" onclick="handleSectionClick('mitapp', ['assets/mit.pdf'])">
+                            <div class="p-12 h-full flex flex-col items-center justify-center text-center">
+                                <h3 class="text-2xl font-serif mb-4 group-hover:scale-110 transition-transform duration-300">MIT App Inventor</h3>
+                                <p class="text-sm text-neutral-500 font-light">Mobile application development</p>
+                                <div class="mt-8 text-xs text-neutral-600 group-hover:text-neutral-400 transition-colors">
+                                    Click to view →
                                 </div>
-                                <!-- REPLACE THIS IMAGE: Put your image in 'assets' folder and name it 'project3.jpg' -->
-                                <img src="assets/project3.jpg" alt="Project 3"
-                                    class="object-cover w-full h-full opacity-60 group-hover:opacity-100 transition-opacity duration-500">
                             </div>
-                            <div class="space-y-6">
-                                <h3 class="text-4xl font-serif italic">MIT Project</h3>
-                                <p class="text-neutral-400 font-light">Research or project documentation. Click below to
-                                    view the PDF.</p>
-                                <a href="assets/mit.pdf" target="_blank"
-                                    class="inline-block text-sm uppercase tracking-widest border-b border-neutral-700 pb-1 hover:border-neutral-100 transition-colors">View
-                                    Document</a>
-                            </div>
+                            <div class="h-1 bg-gradient-to-r from-neutral-700 via-neutral-500 to-transparent group-hover:via-neutral-300 transition-all duration-300"></div>
                         </div>
 
-                        <!-- Project 4 -->
-                        <div class="group grid grid-cols-1 md:grid-cols-2 gap-12 items-center md:flex-row-reverse">
-                            <div class="order-1 md:order-2 aspect-video bg-neutral-800 overflow-hidden relative">
-                                <div
-                                    class="absolute inset-0 bg-neutral-700/50 group-hover:scale-105 transition-transform duration-700 z-10">
+                        <!-- 4. Tinkercad -->
+                        <div class="section-box border border-neutral-700 bg-neutral-900/40 hover:bg-neutral-800/60 transition-all duration-300 cursor-pointer overflow-hidden group" data-section="tinkercad" onclick="handleSectionClick('tinkercad', ['assets/Tinker cad.pdf', 'assets/Tinker cad.docx'])">
+                            <div class="p-12 h-full flex flex-col items-center justify-center text-center">
+                                <h3 class="text-2xl font-serif mb-4 group-hover:scale-110 transition-transform duration-300">Tinkercad</h3>
+                                <p class="text-sm text-neutral-500 font-light">3D design and rapid prototyping</p>
+                                <div class="mt-8 text-xs text-neutral-600 group-hover:text-neutral-400 transition-colors">
+                                    2 documents →
                                 </div>
-                                <!-- REPLACE THIS IMAGE: Put your image in 'assets' folder and name it 'project4.jpg' -->
-                                <img src="assets/project4.jpg" alt="Project 4"
-                                    class="object-cover w-full h-full opacity-60 group-hover:opacity-100 transition-opacity duration-500">
                             </div>
-                            <div class="order-2 md:order-1 space-y-6">
-                                <h3 class="text-4xl font-serif italic">Digital Fabrication & Scratch</h3>
-                                <p class="text-neutral-400 font-light">An exploration of logic-based design and
-                                    interactive prototyping using Scratch. Click below to view the documentation.</p>
-                                <a href="assets/scratch.pdf" target="_blank"
-                                    class="inline-block text-sm uppercase tracking-widest border-b border-neutral-700 pb-1 hover:border-neutral-100 transition-colors">View
-                                    Project</a>
+                            <div class="h-1 bg-gradient-to-r from-neutral-700 via-neutral-500 to-transparent group-hover:via-neutral-300 transition-all duration-300"></div>
+                        </div>
+
+                        <!-- 5. Computational Hardware -->
+                        <div class="section-box border border-neutral-700 bg-neutral-900/40 hover:bg-neutral-800/60 transition-all duration-300 cursor-pointer overflow-hidden group" data-section="comphard" onclick="handleSectionClick('comphard', ['assets/computational-hardware-1.pdf', 'assets/Computational Hardware 2.docx'])">
+                            <div class="p-12 h-full flex flex-col items-center justify-center text-center">
+                                <h3 class="text-2xl font-serif mb-4 group-hover:scale-110 transition-transform duration-300">Computational Hardware</h3>
+                                <p class="text-sm text-neutral-500 font-light">Hardware design and analysis</p>
+                                <div class="mt-8 text-xs text-neutral-600 group-hover:text-neutral-400 transition-colors">
+                                    2 documents →
+                                </div>
                             </div>
+                            <div class="h-1 bg-gradient-to-r from-neutral-700 via-neutral-500 to-transparent group-hover:via-neutral-300 transition-all duration-300"></div>
+                        </div>
+
+                        <!-- 6. Django App Development -->
+                        <div class="section-box border border-neutral-700 bg-neutral-900/40 hover:bg-neutral-800/60 transition-all duration-300 cursor-pointer overflow-hidden group" data-section="django" onclick="handleSectionClick('django', ['assets/Django App Development'])">
+                            <div class="p-12 h-full flex flex-col items-center justify-center text-center">
+                                <h3 class="text-2xl font-serif mb-4 group-hover:scale-110 transition-transform duration-300">Django App Development</h3>
+                                <p class="text-sm text-neutral-500 font-light">Web application backend development</p>
+                                <div class="mt-8 text-xs text-neutral-600 group-hover:text-neutral-400 transition-colors">
+                                    Click to view →
+                                </div>
+                            </div>
+                            <div class="h-1 bg-gradient-to-r from-neutral-700 via-neutral-500 to-transparent group-hover:via-neutral-300 transition-all duration-300"></div>
+                        </div>
+
+                        <!-- 7. IOT Assignment -->
+                        <div class="section-box border border-neutral-700 bg-neutral-900/40 hover:bg-neutral-800/60 transition-all duration-300 cursor-pointer overflow-hidden group" data-section="iot" onclick="handleSectionClick('iot', ['assets/23BTT028-IOT.docx'])">
+                            <div class="p-12 h-full flex flex-col items-center justify-center text-center">
+                                <h3 class="text-2xl font-serif mb-4 group-hover:scale-110 transition-transform duration-300">IOT Assignment</h3>
+                                <p class="text-sm text-neutral-500 font-light">Internet of Things project work</p>
+                                <div class="mt-8 text-xs text-neutral-600 group-hover:text-neutral-400 transition-colors">
+                                    Click to view →
+                                </div>
+                            </div>
+                            <div class="h-1 bg-gradient-to-r from-neutral-700 via-neutral-500 to-transparent group-hover:via-neutral-300 transition-all duration-300"></div>
+                        </div>
+
+                        <!-- 8. Android App Development -->
+                        <div class="section-box border border-neutral-700 bg-neutral-900/40 hover:bg-neutral-800/60 transition-all duration-300 cursor-pointer overflow-hidden group" data-section="android" onclick="handleSectionClick('android', ['assets/Android App Development.zip'])">
+                            <div class="p-12 h-full flex flex-col items-center justify-center text-center">
+                                <h3 class="text-2xl font-serif mb-4 group-hover:scale-110 transition-transform duration-300">Android App Development</h3>
+                                <p class="text-sm text-neutral-500 font-light">Mobile app development projects</p>
+                                <div class="mt-8 text-xs text-neutral-600 group-hover:text-neutral-400 transition-colors">
+                                    Click to view →
+                                </div>
+                            </div>
+                            <div class="h-1 bg-gradient-to-r from-neutral-700 via-neutral-500 to-transparent group-hover:via-neutral-300 transition-all duration-300"></div>
+                        </div>
+
+                        <!-- 9. My Project -->
+                        <div class="section-box border border-neutral-700 bg-neutral-900/40 hover:bg-neutral-800/60 transition-all duration-300 cursor-pointer overflow-hidden group" data-section="myproject" onclick="window.open('https://teamalpha8.github.io/', '_blank')">
+                            <div class="p-12 h-full flex flex-col items-center justify-center text-center">
+                                <h3 class="text-2xl font-serif mb-4 group-hover:scale-110 transition-transform duration-300">My Project</h3>
+                                <p class="text-sm text-neutral-500 font-light">Personal project showcase</p>
+                                <div class="mt-8 text-xs text-neutral-600 group-hover:text-neutral-400 transition-colors">
+                                    Click to view →
+                                </div>
+                            </div>
+                            <div class="h-1 bg-gradient-to-r from-neutral-700 via-neutral-500 to-transparent group-hover:via-neutral-300 transition-all duration-300"></div>
                         </div>
                     </div>
                 </div>
             </section>
+
+            <!-- Modal for Multiple Documents -->
+            <div id="documentModal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4">
+                <div class="bg-neutral-900 border border-neutral-700 max-w-4xl w-full max-h-[90vh] overflow-y-auto relative">
+                    <button onclick="closeDocumentModal()" class="absolute top-4 right-4 text-neutral-400 hover:text-white text-2xl z-50">×</button>
+                    <div id="modalContent" class="p-8">
+                        <!-- Content will be dynamically inserted here -->
+                    </div>
+                </div>
+            </div>
 
             <!-- Contact Section -->
             <section id="contact" class="min-h-screen flex items-center justify-center p-8">
